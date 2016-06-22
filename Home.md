@@ -4,4 +4,5 @@
 [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
 ## shortcut to inspect element 
 win+ctrl+shift+c
-
+## Netbeans HTMl editor plugin 
+http://plugins.netbeans.org/plugin/56168/html-wysiwyg
