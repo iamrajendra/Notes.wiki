@@ -8,3 +8,7 @@ win+ctrl+shift+c
 http://plugins.netbeans.org/plugin/56168/html-wysiwyg
 ## shortcut to open Terminal in android studio 
 alt+f12
+
+## Library  for walk Through 
+https://github.com/gotokatsuya/walker
+https://github.com/worker8/TourGuide
