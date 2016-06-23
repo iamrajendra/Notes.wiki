@@ -6,3 +6,5 @@
 win+ctrl+shift+c
 ## Netbeans HTMl editor plugin 
 http://plugins.netbeans.org/plugin/56168/html-wysiwyg
+## shortcut to open Terminal in android studio 
+alt+f12
