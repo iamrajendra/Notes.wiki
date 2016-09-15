@@ -12,3 +12,6 @@ alt+f12
 ## Library  for walk Through 
 https://github.com/gotokatsuya/walker
 https://github.com/worker8/TourGuide
+## svg repository
+
+https://www.onlinewebfonts.com/icon/search?q=phone+with+plus+icon
