@@ -15,3 +15,5 @@ https://github.com/worker8/TourGuide
 ## svg repository
 
 https://www.onlinewebfonts.com/icon/search?q=phone+with+plus+icon
+
+http://crushingcode.co/publish-your-android-library-via-jcenter/
