@@ -17,3 +17,5 @@ https://github.com/worker8/TourGuide
 https://www.onlinewebfonts.com/icon/search?q=phone+with+plus+icon
 
 http://crushingcode.co/publish-your-android-library-via-jcenter/
+
+https://inthecheesefactory.com/blog/how-to-upload-library-to-jcenter-maven-central-as-dependency/en
