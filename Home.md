@@ -23,3 +23,5 @@ https://inthecheesefactory.com/blog/how-to-upload-library-to-jcenter-maven-centr
 ## Artifactory 
 
 https://www.jfrog.com/open-source/
+## Publish your Library in JCentral 
+http://blog.raffaeu.com/archive/2016/01/20/publish-android-library-to-maven-using-android-studio-1-5.aspx
