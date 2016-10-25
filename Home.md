@@ -31,3 +31,5 @@ http://blog.raffaeu.com/archive/2016/01/20/publish-android-library-to-maven-usin
 https://www.sitepoint.com/9-more-essential-plugins-for-android-studio/
 
 http://www.firsttimersonly.com/
+
+https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
