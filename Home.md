@@ -29,3 +29,5 @@ http://blog.raffaeu.com/archive/2016/01/20/publish-android-library-to-maven-usin
 ## Important Plugin 
 
 https://www.sitepoint.com/9-more-essential-plugins-for-android-studio/
+
+http://www.firsttimersonly.com/
