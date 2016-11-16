@@ -33,3 +33,5 @@ https://www.sitepoint.com/9-more-essential-plugins-for-android-studio/
 http://www.firsttimersonly.com/
 
 https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
+
+stackoverflow.com/questions/6330200a/how-to-quit-android-application-programmatically
